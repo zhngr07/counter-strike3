@@ -1,0 +1,6 @@
+{
+  "name": "Strike Protocol — Tactical 3D Browser FPS",
+  "description": "Full-scale browser 3D tactical first-person shooter with 20 weapons, 3 playable maps, economy & bomb defusal, tactical AI bots, and real-time Socket.IO multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
